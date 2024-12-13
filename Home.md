@@ -1,6 +1,6 @@
 
 <div align="center">
-  <h1>LeetCode :: 문제공유 </h1>
+  <h1>코테&알고리즘 :: 문제공유 </h1>
 </div>
 
 
