@@ -118,24 +118,24 @@
 #### 기초
 | 문제이름 | 문제링크 |
 |---------|----------|
-| 트리 순회 기본 | https://www.acmicpc.net/problem/1991 |
-| 완전 이진 트리 | https://www.acmicpc.net/problem/9934 |
-| 트리의 부모 찾기 | https://www.acmicpc.net/problem/11725 |
-| 이진 트리의 높이 | https://www.acmicpc.net/problem/1068 |
+| 이진 트리의 최대 깊이 | https://leetcode.com/problems/maximum-depth-of-binary-tree/ |
+| 이진 트리의 중위 순회 | https://leetcode.com/problems/binary-tree-inorder-traversal/ |
+| 같은 트리인지 비교 | https://leetcode.com/problems/same-tree/description/ |
+| 이진 트리 반전 | https://leetcode.com/problems/invert-binary-tree/ | 
 
 #### 중급
 | 문제이름 | 문제링크 |
 |---------|----------|
-| 이진 검색 트리 | https://www.acmicpc.net/problem/5639 |
-| 트리의 높이와 너비 | https://www.acmicpc.net/problem/2250 |
-| 트리와 쿼리 | https://www.acmicpc.net/problem/15681 |
+| 이진 트리 레벨 순서 순회 | https://leetcode.com/problems/binary-tree-level-order-traversal/ |
+| 이진 탐색 트리 검증 | https://leetcode.com/problems/validate-binary-search-tree/description/ |
+| 전위 및 중위 순회로부터 이진트리 구축| https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/|
 
 #### 심화
 | 문제이름 | 문제링크 |
 |---------|----------|
-| 트리의 순회 | https://www.acmicpc.net/problem/2263 |
-| 가장 가까운 공통 조상 | https://www.acmicpc.net/problem/3584 |
-| 트리의 지름 | https://www.acmicpc.net/problem/1967 |
+| 이진 변환 반복하기 | https://school.programmers.co.kr/learn/courses/30/lessons/70129 |
+| 이진 트리 최대 경로 합 | https://leetcode.com/problems/binary-tree-maximum-path-sum/description/ |
+| 이진 트리 직렬화 및 역직렬화 | https://leetcode.com/problems/serialize-and-deserialize-binary-tree/description/ |
 
 <br/>
 
