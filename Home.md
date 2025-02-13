@@ -147,6 +147,10 @@
 | 한 번만 등장한 문자 | https://school.programmers.co.kr/learn/courses/30/lessons/120896 |
 | 숫자 카드 | https://www.acmicpc.net/problem/10815 |
 | 무작위로 K개의 수 뽑기 | https://school.programmers.co.kr/learn/courses/30/lessons/181858 |
+| Contains Duplicate | https://leetcode.com/problems/contains-duplicate |
+| Intersection of Two Arrays | https://leetcode.com/problems/intersection-of-two-arrays/ |
+| Design HashSet | https://leetcode.com/problems/design-hashset |
+| Count the Number of Consistent Strings | https://leetcode.com/problems/count-the-number-of-consistent-strings |
 
 #### 중급
 | 문제이름 | 문제링크 |
@@ -154,6 +158,9 @@
 | 대칭 차집합 | https://www.acmicpc.net/problem/1269 |
 | 서로 다른 부분 문자열의 개수 | https://www.acmicpc.net/problem/11478 |
 | 소인수분해 | https://school.programmers.co.kr/learn/courses/30/lessons/120852 |
+| Maximum XOR of Two Numbers in an Array | https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array |
+| Longest Consecutive Sequence | https://leetcode.com/problems/longest-consecutive-sequence |
+| Repeated DNA Sequences | https://leetcode.com/problems/repeated-dna-sequences |
 
 #### 심화
 | 문제이름 | 문제링크 |
@@ -161,6 +168,9 @@
 | 문자열 집합 | https://www.acmicpc.net/problem/14425 |
 | 집합의 표현 | https://www.acmicpc.net/problem/1717 |
 | 친구 네트워크 | https://www.acmicpc.net/problem/4195 |
+| Smallest Range Covering Elements from K Lists | https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists |
+| Making A Large Island | https://leetcode.com/problems/making-a-large-island |
+| Longest Common Subpath | https://leetcode.com/problems/longest-common-subpath |
 
 <br/>
 
