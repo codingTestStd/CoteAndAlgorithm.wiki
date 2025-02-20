@@ -182,6 +182,10 @@
 | 바이러스 | https://www.acmicpc.net/problem/2606 |
 | 단지번호붙이기 | https://www.acmicpc.net/problem/2667 |
 | 미로 탐색 | https://www.acmicpc.net/problem/2178 |
+| Find the Town Judge | https://leetcode.com/problems/find-the-town-judge/ |
+| Find if Path Exists in Graph | https://leetcode.com/problems/find-if-path-exists-in-graph/ |
+| Find Center of Star Graph | https://leetcode.com/problems/find-center-of-star-graph/ |
+| Node With Highest Edge Score | https://leetcode.com/problems/node-with-highest-edge-score/ |
 
 #### 중급
 | 문제이름 | 문제링크 |
