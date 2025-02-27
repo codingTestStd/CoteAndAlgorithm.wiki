@@ -211,6 +211,10 @@
 | N과 M (2) | https://www.acmicpc.net/problem/15650 |
 | N과 M (3) | https://www.acmicpc.net/problem/15651 |
 | N과 M (4) | https://www.acmicpc.net/problem/15652 |
+| Permutations | [[🔗 LeetCode](https://leetcode.com/problems/permutations/)](https://leetcode.com/problems/permutations/) |
+| Combinations | [[🔗 LeetCode](https://leetcode.com/problems/combinations/)](https://leetcode.com/problems/combinations/) |
+| Subsets | [[🔗 LeetCode](https://leetcode.com/problems/subsets/)](https://leetcode.com/problems/subsets/) |
+| Generate Parentheses | [[🔗 LeetCode](https://leetcode.com/problems/generate-parentheses/)](https://leetcode.com/problems/generate-parentheses/) |
 
 #### 중급
 | 문제이름 | 문제링크 |
@@ -218,6 +222,9 @@
 | 부분수열의 합 | https://www.acmicpc.net/problem/1182 |
 | 로또 | https://www.acmicpc.net/problem/6603 |
 | 연산자 끼워넣기 | https://www.acmicpc.net/problem/14888 |
+| Combination Sum | [[🔗 LeetCode](https://leetcode.com/problems/combination-sum/)](https://leetcode.com/problems/combination-sum/) |
+| Combination Sum II | [[🔗 LeetCode](https://leetcode.com/problems/combination-sum-ii/)](https://leetcode.com/problems/combination-sum-ii/) |
+| Path Sum II | [[🔗 LeetCode](https://leetcode.com/problems/path-sum-ii/)](https://leetcode.com/problems/path-sum-ii/) |
 
 #### Level 2
 | 문제이름 | 문제링크 |
@@ -225,8 +232,9 @@
 | N-Queen | https://school.programmers.co.kr/learn/courses/30/lessons/12952 |
 | 소수 찾기 | https://school.programmers.co.kr/learn/courses/30/lessons/42839 |
 | 양궁대회 | https://school.programmers.co.kr/learn/courses/30/lessons/92342 |
-
-<br/>
+| N-Queens | [[🔗 LeetCode](https://leetcode.com/problems/n-queens/)](https://leetcode.com/problems/n-queens/) |
+| Letter Combinations of a Phone Number | [[🔗 LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) |
+| Palindrome Partitioning | [[🔗 LeetCode](https://leetcode.com/problems/palindrome-partitioning/)](https://leetcode.com/problems/palindrome-partitioning/) |
 
 ### 9주 정렬
 #### 기초
