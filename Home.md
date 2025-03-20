@@ -265,6 +265,10 @@
 #### 기초
 | 문제이름 | 문제링크 |
 |---------|----------|
+| 이진변환 | https://school.programmers.co.kr/learn/courses/30/lessons/70129 |
+| 점프와 순간 이동 | https://school.programmers.co.kr/learn/courses/30/lessons/12980 |
+| 카펫 | https://school.programmers.co.kr/learn/courses/30/lessons/42842 |
+| 롤케이크 자르기 | https://school.programmers.co.kr/learn/courses/30/lessons/132265 |
 | 톱니바퀴 | https://www.acmicpc.net/problem/14891 |
 | 로봇 청소기 | https://www.acmicpc.net/problem/14503 |
 | 뱀 | https://www.acmicpc.net/problem/3190 |
